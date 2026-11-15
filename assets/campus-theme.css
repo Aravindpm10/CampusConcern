@@ -1,0 +1,184 @@
+* {
+    box-sizing: border-box;
+}
+
+:root {
+    color-scheme: light;
+    --ink: #19333a;
+    --muted: #52666d;
+    --coral: #ed5b43;
+    --teal: #087e83;
+    --border: rgba(25, 51, 58, 0.13);
+}
+
+body {
+    color: var(--ink) !important;
+    background-color: #f9f5ed !important;
+    background-image:
+        repeating-linear-gradient(135deg, rgba(255, 255, 255, 0.22) 0 2px, transparent 2px 42px),
+        linear-gradient(112deg, rgba(255, 201, 111, 0.72) 0 17%, transparent 17% 39%, rgba(245, 139, 151, 0.55) 39% 57%, transparent 57% 77%, rgba(77, 193, 176, 0.58) 77% 100%),
+        linear-gradient(135deg, #ffe5ac 0%, #ffd1d6 38%, #c9eaff 70%, #b8efd8 100%) !important;
+    background-attachment: fixed !important;
+}
+
+h1, h2, h3 {
+    color: #19333a !important;
+}
+
+.panel,
+.card {
+    background: rgba(255, 255, 255, 0.94) !important;
+    border: 1px solid var(--border) !important;
+    border-top: 5px solid #ed5b43 !important;
+    border-radius: 8px !important;
+    box-shadow: 0 22px 58px rgba(37, 57, 63, 0.16) !important;
+    animation: panel-arrive 420ms ease-out both;
+}
+
+label {
+    color: #29444a !important;
+}
+
+input,
+select,
+textarea {
+    border-color: rgba(25, 51, 58, 0.2) !important;
+    border-radius: 8px !important;
+    color: var(--ink);
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: var(--teal) !important;
+    box-shadow: 0 0 0 3px rgba(8, 126, 131, 0.17) !important;
+}
+
+button,
+.action-btn,
+.admin-button {
+    border-radius: 8px !important;
+    transition: transform 160ms ease, filter 160ms ease, box-shadow 160ms ease;
+}
+
+button:not([type="reset"]):not(.danger),
+.action-btn:not(.danger) {
+    background: linear-gradient(115deg, #ed5b43, #e34e73 52%, #8b4b98) !important;
+    color: #fff !important;
+}
+
+button[type="reset"],
+.back-btn,
+.history-button {
+    border-radius: 8px !important;
+    background: #d7f0eb !important;
+    color: #15555a !important;
+}
+
+.logout-btn,
+.logout-button,
+.danger,
+.action-btn[value="delete"] {
+    background: linear-gradient(115deg, #e94d4d, #c82e59) !important;
+    color: #fff !important;
+}
+
+.admin-button {
+    border-radius: 8px !important;
+    box-shadow: 0 12px 24px rgba(25, 51, 58, 0.16) !important;
+}
+
+.admin-button:nth-child(5n + 1) { background: linear-gradient(120deg, #ed5b43, #f28a48) !important; }
+.admin-button:nth-child(5n + 2) { background: linear-gradient(120deg, #087e83, #32ad9b) !important; }
+.admin-button:nth-child(5n + 3) { background: linear-gradient(120deg, #d54d72, #ed8094) !important; }
+.admin-button:nth-child(5n + 4) { background: linear-gradient(120deg, #5068b5, #5897c3) !important; }
+.admin-button:nth-child(5n) { background: linear-gradient(120deg, #b67728, #e2a53c) !important; }
+
+button:hover,
+a.admin-button:hover {
+    filter: brightness(1.06) saturate(1.08);
+    transform: translateY(-2px);
+}
+
+button:focus-visible,
+a:focus-visible {
+    outline: 3px solid rgba(8, 126, 131, 0.45);
+    outline-offset: 3px;
+}
+
+.message,
+.alert {
+    border-radius: 8px !important;
+}
+
+table {
+    border-radius: 8px !important;
+    overflow: hidden;
+}
+
+thead th {
+    background: linear-gradient(110deg, #fbe0b3, #f7d1d9) !important;
+    color: #53343b !important;
+}
+
+tbody tr:nth-child(even) {
+    background: rgba(215, 240, 235, 0.48) !important;
+}
+
+@keyframes panel-arrive {
+    from { opacity: 0; transform: translateY(8px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 640px) {
+    body {
+        background-attachment: scroll !important;
+    }
+
+    .page-shell {
+        width: 100%;
+    }
+
+    .top-bar {
+        align-items: flex-start !important;
+        flex-direction: column;
+    }
+
+    .panel,
+    .card {
+        padding: 20px !important;
+    }
+
+    .form-row {
+        align-items: stretch !important;
+        flex-direction: column;
+        gap: 8px !important;
+    }
+
+    .form-row label {
+        min-width: 0 !important;
+        padding-top: 0 !important;
+    }
+
+    .form-row input,
+    .form-row select,
+    .form-row textarea {
+        min-width: 0 !important;
+        width: 100%;
+    }
+
+    table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+    }
+}
