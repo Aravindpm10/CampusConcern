@@ -4,32 +4,32 @@
 
 :root {
     color-scheme: light;
-    --ink: #19333a;
-    --muted: #52666d;
-    --coral: #ed5b43;
-    --teal: #087e83;
-    --border: rgba(25, 51, 58, 0.13);
+    --ink: #263b3b;
+    --muted: #667674;
+    --terracotta: #a85d43;
+    --teal: #286d68;
+    --border: rgba(38, 59, 59, 0.13);
 }
 
 body {
     color: var(--ink) !important;
-    background-color: #f9f5ed !important;
+    background-color: #f3f6f2 !important;
     background-image:
-        repeating-linear-gradient(135deg, rgba(255, 255, 255, 0.22) 0 2px, transparent 2px 42px),
-        linear-gradient(112deg, rgba(255, 201, 111, 0.72) 0 17%, transparent 17% 39%, rgba(245, 139, 151, 0.55) 39% 57%, transparent 57% 77%, rgba(77, 193, 176, 0.58) 77% 100%),
-        linear-gradient(135deg, #ffe5ac 0%, #ffd1d6 38%, #c9eaff 70%, #b8efd8 100%) !important;
+        radial-gradient(ellipse at 8% 8%, rgba(155, 184, 162, 0.24), transparent 38%),
+        radial-gradient(ellipse at 92% 88%, rgba(190, 202, 190, 0.3), transparent 42%),
+        linear-gradient(135deg, #f8f8f4 0%, #edf3ef 52%, #f2f4f0 100%) !important;
     background-attachment: fixed !important;
 }
 
 h1, h2, h3 {
-    color: #19333a !important;
+    color: #263b3b !important;
 }
 
 .panel,
 .card {
     background: rgba(255, 255, 255, 0.94) !important;
     border: 1px solid var(--border) !important;
-    border-top: 5px solid #ed5b43 !important;
+    border-top: 4px solid var(--terracotta) !important;
     border-radius: 8px !important;
     box-shadow: 0 22px 58px rgba(37, 57, 63, 0.16) !important;
     animation: panel-arrive 420ms ease-out both;
@@ -63,7 +63,7 @@ button,
 
 button:not([type="reset"]):not(.danger),
 .action-btn:not(.danger) {
-    background: linear-gradient(115deg, #ed5b43, #e34e73 52%, #8b4b98) !important;
+    background: #286d68 !important;
     color: #fff !important;
 }
 
@@ -71,15 +71,15 @@ button[type="reset"],
 .back-btn,
 .history-button {
     border-radius: 8px !important;
-    background: #d7f0eb !important;
-    color: #15555a !important;
+    background: #e4ede8 !important;
+    color: #315b55 !important;
 }
 
 .logout-btn,
 .logout-button,
 .danger,
 .action-btn[value="delete"] {
-    background: linear-gradient(115deg, #e94d4d, #c82e59) !important;
+    background: #a6534b !important;
     color: #fff !important;
 }
 
@@ -88,11 +88,11 @@ button[type="reset"],
     box-shadow: 0 12px 24px rgba(25, 51, 58, 0.16) !important;
 }
 
-.admin-button:nth-child(5n + 1) { background: linear-gradient(120deg, #ed5b43, #f28a48) !important; }
-.admin-button:nth-child(5n + 2) { background: linear-gradient(120deg, #087e83, #32ad9b) !important; }
-.admin-button:nth-child(5n + 3) { background: linear-gradient(120deg, #d54d72, #ed8094) !important; }
-.admin-button:nth-child(5n + 4) { background: linear-gradient(120deg, #5068b5, #5897c3) !important; }
-.admin-button:nth-child(5n) { background: linear-gradient(120deg, #b67728, #e2a53c) !important; }
+.admin-button:nth-child(5n + 1) { background: #286d68 !important; }
+.admin-button:nth-child(5n + 2) { background: #55796b !important; }
+.admin-button:nth-child(5n + 3) { background: #55717a !important; }
+.admin-button:nth-child(5n + 4) { background: #8b684d !important; }
+.admin-button:nth-child(5n) { background: #6b7770 !important; }
 
 button:hover,
 a.admin-button:hover {
@@ -102,7 +102,7 @@ a.admin-button:hover {
 
 button:focus-visible,
 a:focus-visible {
-    outline: 3px solid rgba(8, 126, 131, 0.45);
+    outline: 3px solid rgba(40, 109, 104, 0.42);
     outline-offset: 3px;
 }
 
@@ -117,12 +117,12 @@ table {
 }
 
 thead th {
-    background: linear-gradient(110deg, #fbe0b3, #f7d1d9) !important;
-    color: #53343b !important;
+    background: #e8eee8 !important;
+    color: #34504b !important;
 }
 
 tbody tr:nth-child(even) {
-    background: rgba(215, 240, 235, 0.48) !important;
+    background: rgba(228, 237, 232, 0.55) !important;
 }
 
 @keyframes panel-arrive {
